@@ -1,0 +1,66 @@
+<!-- src/main/resources/static/index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Backend AA2 - API</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      background: #f4f6f9;
+      color: #1f2937;
+    }
+
+    .contenedor {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 32px;
+      border-radius: 12px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    }
+
+    h1 {
+      margin-top: 0;
+      color: #0f172a;
+    }
+
+    code {
+      background: #eef2ff;
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+
+    ul {
+      line-height: 1.8;
+    }
+  </style>
+</head>
+<body>
+  <div class="contenedor">
+    <h1>Backend Java Spring Boot - Actividad 4</h1>
+    <p>El servidor está en ejecución correctamente.</p>
+
+    <h2>Endpoints principales</h2>
+    <ul>
+      <li><code>POST /api/auth/login</code></li>
+      <li><code>GET /api/usuarios</code></li>
+      <li><code>GET /api/categorias</code></li>
+      <li><code>GET /api/productos</code></li>
+      <li><code>GET /api/publico/productos</code></li>
+    </ul>
+
+    <h2>Credenciales de prueba</h2>
+    <ul>
+      <li>Usuario: <code>admin</code></li>
+      <li>Correo: <code>admin@universidad.com</code></li>
+      <li>Contraseña: <code>Admin123*</code></li>
+    </ul>
+
+    <h2>Formato XML</h2>
+    <p>Enviar el header <code>Accept: application/xml</code> o usar <code>?formato=xml</code>.</p>
+  </div>
+</body>
+</html>
